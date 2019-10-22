@@ -1,8 +1,8 @@
 Welcome to the Python-uygulamalar wiki!
 
-Toplam 800 adetten fazla A'dan Z'ye Python uygulamarı. Tüm program, alt-program, okunacak veri dosyaları ve resimlerle anında çalıştırıp (Ücretsiz Python kurulumunu takiben), örnekler üzerinde istediğiniz değişiklikleri yapabilirsiniz.
+Toplam 800 adetten fazla A'dan Z'ye Python uygulamaları. Tüm program, alt-program, okunacak veri dosyaları ve resimlerle anında çalıştırıp (Ücretsiz Python kurulumunu takiben), örnekler üzerinde istediğiniz değişiklikleri yapabilirsiniz.
 
-Python için işletmecilerin Pandas yaygın-sayfa; teknikcilerin ise NumPy, SciPi ve Mathplotlib; renkli GUI meraklıların ise Tkinter modül örnekleri çok ilgilerini çekecektir.
+Python için işletmecilerin Pandas yaygın-sayfa; teknikcilerin NumPy, SciPi ve Mathplotlib; renkli GUI meraklıların ise Tkinter modüllü örnekler çok ilgilerini çekecektir.
 
 İyi vakit geçirmeler...
 
